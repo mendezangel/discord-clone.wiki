@@ -1,6 +1,6 @@
 Welcome to the Group-Project wiki!
 
-## Database Schema
+## [Database Schema]()
   database layout of this project
 
 ## Feature List
