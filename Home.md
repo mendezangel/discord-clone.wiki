@@ -1,0 +1,10 @@
+Welcome to the Group-Project wiki!
+
+## Database Schema
+  database layout of this project
+
+## Feature List
+  features that are planned
+
+## [Scorecard](https://docs.google.com/spreadsheets/d/1bsrFZOl8-382p-vNvZ7MZ00koTjKkH9LdlkAw2bMmyE/edit?usp=sharing)
+  project grade 
