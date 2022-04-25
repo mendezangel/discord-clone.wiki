@@ -6,5 +6,5 @@ Welcome to the Group-Project wiki!
 ## Feature List
   features that are planned
 
-## [Scorecard](https://docs.google.com/spreadsheets/d/1bsrFZOl8-382p-vNvZ7MZ00koTjKkH9LdlkAw2bMmyE/edit?usp=sharing)
+## [Scorecard](https://docs.google.com/spreadsheets/d/1bsrFZOl8-382p-vNvZ7MZ00koTjKkH9LdlkAw2bMmyE/edit#gid=1927083016)
   project grade 
