@@ -23,5 +23,8 @@
 ## Bonus features
 
 ### `account customization`
+  - Users should be able to upload an avatar
+  - Users should be able to change their display name 
 
 ### `friends`
+  - Users can keep track of people they have friended 
