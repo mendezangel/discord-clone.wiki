@@ -40,9 +40,16 @@
       - Navigating to your message cog will allow you to delete message
 ## DM
   - **CREATE**
-
+    - As a logged in user you will be able to direct message another user
+      - Navigating to another users name will allow you to open a DM with them
+      - Navigating to the @me channel will allow you to search for users or friends to DM
   - **READ**
-
+    - As a logged in user you will be able to view DMs sent to you
+      - Navigating to the @me's channel bar will show you every DM
+      - Sending a DM will redirect to @me specific DM page
   - **UPDATE**
-
+    - As a logged in user you will be able to update any of your previously sent DM's
+      - Navigating to your DM message settings cog will allow you to update DM
   - **DELETE**
+    - As a logged in user you will be able to delete any of your previously sent DM's
+      - Navigating to your DM message settings cog will allow you to delete DM
