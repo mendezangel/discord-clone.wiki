@@ -3,6 +3,8 @@ Welcome to the Group-Project wiki!
 ## Database Schema
   database layout of this project
 
+## [User Stories] ()
+
 ## [Feature List](https://github.com/mendezangel/python-group-project/wiki/Features)
   features that are planned
 
