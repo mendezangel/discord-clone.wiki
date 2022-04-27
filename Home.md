@@ -1,6 +1,7 @@
 Welcome to the Group-Project wiki!
 
 ## Database Schema
+- Name Suggestion: Strife or Eris
 
 ## [User Stories](https://github.com/mendezangel/discord-clone/wiki/User-Stories)
 
