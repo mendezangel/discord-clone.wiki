@@ -1,1 +1,7 @@
-WIP
+- state: {
+  - server: {}
+  - channels: {}
+  - messages: {}
+  - members: {}
+- }
+
