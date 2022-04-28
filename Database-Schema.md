@@ -54,9 +54,3 @@ https://dbdiagram.io/d/6269629e95e7f23c61848dd9
 |sender_id|integer|not null|
 |recipient_id|integer|not null|
 
-# `User_channel`
-|Column name|Data Type|Details|
-|---|---|---|
-|id|integer|PK|
-|channel_id|integer|not null|
-|user_id|integer|not null|
