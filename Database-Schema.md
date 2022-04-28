@@ -1,5 +1,6 @@
 
-![Discord-schema](https://user-images.githubusercontent.com/69633370/165639003-5cef5800-31d8-45ee-9e61-d1c8d1e77cc7.png)
+![Screenshot 2022-04-28 173921](https://user-images.githubusercontent.com/69633370/165850153-c48a3741-7cc3-4132-b73c-23c40817513d.png)
+
 
 
 https://dbdiagram.io/d/6269629e95e7f23c61848dd9
