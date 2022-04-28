@@ -13,6 +13,7 @@ https://dbdiagram.io/d/6269629e95e7f23c61848dd9
 |email|varchar|unique, not null|
 |hashed_password|varchar|not null|
 |profile_pic|varchar||
+|me_server|integer|unique|
 
 # `Servers`
 |Column name|Data Type|Details|
@@ -29,6 +30,7 @@ https://dbdiagram.io/d/6269629e95e7f23c61848dd9
 |id|integer|PK|
 |name|varchar(20)|not null|
 |server_id|integer|not null|
+|server2_id|integer||
 
 # `messages`
 |Column name|Data Type|Details|
