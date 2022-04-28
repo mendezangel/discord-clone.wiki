@@ -1,5 +1,5 @@
 ## Servers
-### **As a logged in user you would want to have full CRUD on servers to engage with communities of shared interest.**
+**As a logged in user you would want to have full CRUD on servers to engage with communities of shared interest.**
  - **CREATE**
      - Navigating to the left sidebar plus icon will allow you to create/join a server
      - When creating a server you'll be able to customize server icon and server name
@@ -14,7 +14,7 @@
       - Navigating to server settings will allow you to delete the server
         - A user would want to delete a server if not needed / community became toxic / dead server
 ## Channels
-### **As a logged in user you would want to have full CRUD on channels to organize/manage server topics.**
+**As a logged in user you would want to have full CRUD on channels to organize/manage server topics.**
   - **CREATE**
       - Navigating to the top of the channels-bar will pop up a plus icon to create a new channel
         - A user would want to do this to organize different topics 
@@ -28,7 +28,7 @@
       - Navigating to the channel settings cog will allow you to delete the channel
         - A user would want to delete a channel if it became dead or not useful anymore
 ## Chat
-### **As a logged in user you would want to have full CRUD on messages to interact with communities/friends.**
+**As a logged in user you would want to have full CRUD on messages to interact with communities/friends.**
   - **CREATE**
       - Navigating to the chat box will allow you to draft and send a message
         - A user would want to create a chat to talk to other people 
@@ -42,7 +42,7 @@
       - Navigating to your message cog will allow you to delete message
         -  A user would want to delete a message if inappropriate/ not needed / embarrassing 
 ## DM
-### **As a logged in user you would want to have full CRUD on DM's to meet/talk to friends/strangers.**
+**As a logged in user you would want to have full CRUD on DM's to meet/talk to friends/strangers.**
   - **CREATE**
       - Navigating to another users name will allow you to open a DM with them
       - Navigating to the @me channel will allow you to search for users or friends to DM
