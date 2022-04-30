@@ -1,7 +1,5 @@
 - state: {
-  - server: {}
-  - channels: {}
-  - messages: {}
-  - members: {}
+  - server: { members:{} }
+  - channels: { messages:{} }
 - }
 
