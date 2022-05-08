@@ -35,12 +35,7 @@
   - **READ**
       - Navigating to a specific channel will allow you to view channel messages
         - A user would want to read a message to respond
-  - **UPDATE**
-      - Navigating to your message cog will allow you to edit message
-        - A user would want to update a message in case of a typo/ rewording
-  - **DELETE**
-      - Navigating to your message cog will allow you to delete message
-        -  A user would want to delete a message if inappropriate/ not needed / embarrassing 
+
 ## DM
 **As a logged in user you would want to have full CRUD on DM's to meet/talk to friends/strangers.**
   - **CREATE**
@@ -51,9 +46,3 @@
       - Navigating to the @me's channel bar will show you every DM
       - Sending a DM will redirect to @me specific DM page
         - A user would want to read a DM to respond
-  - **UPDATE**
-      - Navigating to your DM message settings cog will allow you to update DM
-        - A user would want to update a DM in case of a typo/ rewording
-  - **DELETE**
-      - Navigating to your DM message settings cog will allow you to delete DM
-        -  A user would want to delete a DM if inappropriate / not needed / embarrassing.
