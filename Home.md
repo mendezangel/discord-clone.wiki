@@ -1,4 +1,4 @@
-Welcome to the Group-Project wiki!
+Welcome to the Strife wiki!
 
 ## [Database Schema](https://github.com/mendezangel/discord-clone/wiki/Database-Schema)
 
